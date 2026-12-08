@@ -17,23 +17,23 @@
 
 ---
 
-## ✨ Preview
+## Preview
 
 <p align="center">
   <img src="assets/preview.svg" alt="Expanded usage panel (illustration)" width="88%">
 </p>
 <p align="center"><sub>Illustration. The UI text is in Chinese and the numbers are made up.</sub></p>
 
-## 🚀 Features
+## Features
 
 - **Always visible**: 5-hour usage %, a progress bar and a reset countdown at the top of the page
 - **Details on click**: 7-day limits (all models / Opus / Sonnet …), whatever the API returns
-- **Color-coded**: 🟢 under 50%, 🟡 50–80%, 🔴 80% and above
+- **Color-coded**: green under 50%, yellow 50–80%, red 80% and above
 - **Auto-refresh**: on a timer, plus a few times after you send a message
 - **Draggable**: put it anywhere; the position is remembered
 - **Tiny**: one JS file, zero dependencies, and the only permission it asks for is `storage`
 
-## 📦 Install
+## Install
 
 1. `git clone https://github.com/yihuang0830/claude-usage-bar.git`, or **Code → Download ZIP** and unzip it
 2. Open `chrome://extensions` and turn on **Developer mode**
@@ -42,14 +42,14 @@
 
 It installs the same way in Edge, Brave and Arc.
 
-## 🔒 Privacy
+## Privacy
 
 The extension runs only on `https://claude.ai/*`. It calls claude.ai's own `/api/organizations/{org}/usage` endpoint (the same one the Settings → Usage page uses) with your existing session. Nothing is sent to any third party.
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This is an unofficial personal project. It is not affiliated with Anthropic. "Claude" is a trademark of Anthropic.
 
-## 📄 License
+## License
 
 [MIT](LICENSE)
