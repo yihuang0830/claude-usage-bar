@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Claude Usage Bar" width="100%">
+<img src="assets/banner.en.svg" alt="Claude Usage Bar" width="100%">
 
 <p>
   <img src="https://img.shields.io/badge/Chrome-Extension-4285F4?logo=googlechrome&logoColor=white" alt="Chrome Extension">
@@ -20,7 +20,7 @@
 ## Preview
 
 <p align="center">
-  <img src="assets/preview.svg" alt="Usage in the chat box, and the settings popup (illustration)" width="88%">
+  <img src="assets/preview.en.svg" alt="Usage in the chat box, and the settings popup (illustration)" width="88%">
 </p>
 <p align="center"><sub>Illustration with made-up numbers. The UI can be switched to English in the settings.</sub></p>
 
@@ -36,12 +36,18 @@
 
 ## Install
 
+<p align="center">
+  <img src="assets/install.en.svg" alt="Install steps: download and unzip, turn on Developer mode, Load unpacked, reload claude.ai" width="100%">
+</p>
+
 1. `git clone https://github.com/yihuang0830/claude-usage-bar.git`, or **Code → Download ZIP** and unzip it
 2. Open `chrome://extensions` and turn on **Developer mode**
-3. Click **Load unpacked** and pick the folder
+3. Click **Load unpacked** and pick the folder (`claude-usage-bar-main` if you used the ZIP, the level that contains `manifest.json`)
 4. Open or reload <https://claude.ai>. Your usage appears to the right of the "+" in the chat box
 
-Click the extension icon in the toolbar to open the settings.
+Click the extension icon in the toolbar to open the settings. Pin it via the puzzle icon so it stays in the toolbar.
+
+To update later: download again or `git pull`, then hit the reload button on the extension card in `chrome://extensions`.
 
 It installs the same way in Edge, Brave and Arc.
 

@@ -40,6 +40,10 @@
 
 > 还没上架 Chrome 应用商店，现在用「加载已解压的扩展程序」安装，大约 30 秒。
 
+<p align="center">
+  <img src="assets/install.svg" alt="安装步骤：下载解压、打开开发者模式、加载已解压的扩展程序、刷新 claude.ai" width="100%">
+</p>
+
 1. 下载代码
 
    ```bash
@@ -49,8 +53,11 @@
    也可以在本页点 **Code → Download ZIP**，下载后解压。
 
 2. 打开 `chrome://extensions`，在右上角打开 **开发者模式**
-3. 点 **加载已解压的扩展程序**，选第 1 步得到的文件夹
+3. 点 **加载已解压的扩展程序**，选第 1 步得到的文件夹（ZIP 解压后叫 `claude-usage-bar-main`，选里面直接有 `manifest.json` 的那一层）
 4. 打开或刷新 <https://claude.ai>，聊天框的「+」右边就会出现用量
+5. （可选）点工具栏的拼图图标，把扩展固定到工具栏，之后点它就能打开设置
+
+以后更新：重新下载或 `git pull`，然后在 `chrome://extensions` 里点这个扩展卡片上的刷新按钮。
 
 Edge、Brave、Arc 这些基于 Chromium 的浏览器也是一样的装法。
 
