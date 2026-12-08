@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Usage Bar",
+  "version": "1.0.0",
+  "description": "在 claude.ai 页面上常驻显示 5 小时 / 7 天用量，不用再点进 Settings → Usage。",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
