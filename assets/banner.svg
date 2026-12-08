@@ -24,7 +24,7 @@
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
     <!-- Left: title -->
     <text x="80" y="170" fill="#f5f4ef" font-size="64" font-weight="700" letter-spacing="-1">Claude Usage Bar</text>
-    <text x="82" y="222" fill="#f5f4ef" fill-opacity="0.72" font-size="26">5 小时用量，一直挂在页面顶上</text>
+    <text x="82" y="222" fill="#f5f4ef" fill-opacity="0.72" font-size="26">5 小时用量，就显示在聊天框里</text>
     <text x="82" y="262" fill="#f5f4ef" fill-opacity="0.45" font-size="18">不用再点进 Settings → Usage</text>
     <g font-size="15" fill="#f5f4ef" fill-opacity="0.75">
       <rect x="82" y="300" width="132" height="32" rx="16" fill="#ffffff" fill-opacity="0.08"/>

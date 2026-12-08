@@ -1,88 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
   <defs>
     <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
-      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000" flood-opacity="0.18"/>
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000" flood-opacity="0.22"/>
     </filter>
-    <filter id="sh2" x="-20%" y="-20%" width="140%" height="160%">
-      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#000" flood-opacity="0.3"/>
+    <filter id="sh2" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.35"/>
     </filter>
   </defs>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
     <!-- Browser window -->
-    <g filter="url(#sh)">
-      <rect x="40" y="30" width="1120" height="620" rx="14" fill="#faf9f5"/>
-    </g>
-    <path d="M40 44a14 14 0 0 1 14-14h1092a14 14 0 0 1 14 14v34H40z" fill="#ecebe6"/>
+    <g filter="url(#sh)"><rect x="40" y="30" width="1120" height="540" rx="14" fill="#1f1e1d"/></g>
+    <path d="M40 44a14 14 0 0 1 14-14h1092a14 14 0 0 1 14 14v34H40z" fill="#2b2a27"/>
     <circle cx="66" cy="54" r="6.5" fill="#ff5f57"/>
     <circle cx="88" cy="54" r="6.5" fill="#febc2e"/>
     <circle cx="110" cy="54" r="6.5" fill="#28c840"/>
-    <rect x="380" y="42" width="440" height="24" rx="12" fill="#ffffff"/>
-    <text x="600" y="59" text-anchor="middle" font-size="13" fill="#6b6a65">claude.ai</text>
+    <rect x="380" y="42" width="440" height="24" rx="12" fill="#1f1e1d"/>
+    <text x="600" y="59" text-anchor="middle" font-size="13" fill="#a3a199">claude.ai</text>
+    <!-- extension icon in toolbar -->
+    <rect x="1108" y="42" width="24" height="24" rx="6" fill="#d97757" fill-opacity="0.9"/>
+    <rect x="1113" y="57" width="14" height="3" rx="1.5" fill="#fff"/>
+    <rect x="1113" y="57" width="6" height="3" rx="1.5" fill="#1f1e1d" fill-opacity="0.35"/>
 
-    <!-- Fake sidebar -->
-    <rect x="40" y="78" width="220" height="572" fill="#f2f0e9"/>
-    <path d="M40 636v0a14 14 0 0 0 14 14h206V636z" fill="#f2f0e9"/>
-    <g fill="#dcd9cf">
-      <rect x="64" y="110" width="120" height="12" rx="6"/>
-      <rect x="64" y="150" width="160" height="10" rx="5"/>
-      <rect x="64" y="176" width="140" height="10" rx="5"/>
-      <rect x="64" y="202" width="170" height="10" rx="5"/>
-      <rect x="64" y="228" width="110" height="10" rx="5"/>
-      <rect x="64" y="254" width="150" height="10" rx="5"/>
+    <!-- Greeting placeholder -->
+    <rect x="330" y="150" width="340" height="26" rx="13" fill="#3a3936"/>
+
+    <!-- Composer -->
+    <rect x="150" y="210" width="700" height="130" rx="20" fill="#30302e" stroke="#45443f"/>
+    <text x="180" y="252" font-size="17" fill="#8d8b84">How can I help you today?</text>
+    <!-- plus -->
+    <path d="M182 305h18M191 296v18" stroke="#c2c0b6" stroke-width="2" stroke-linecap="round"/>
+    <!-- right icons -->
+    <g fill="none" stroke="#c2c0b6" stroke-width="1.8" stroke-linecap="round">
+      <rect x="752" y="295" width="10" height="16" rx="5"/>
+      <path d="M747 305a10 10 0 0 0 20 0M757 315v4"/>
+      <path d="M800 299v12M806 295v20M812 301v8M794 302v6"/>
     </g>
 
-    <!-- Fake chat -->
-    <g fill="#e4e1d8">
-      <rect x="640" y="300" width="420" height="44" rx="14"/>
-      <rect x="340" y="372" width="560" height="11" rx="5.5"/>
-      <rect x="340" y="394" width="620" height="11" rx="5.5"/>
-      <rect x="340" y="416" width="500" height="11" rx="5.5"/>
-      <rect x="340" y="448" width="590" height="11" rx="5.5"/>
-      <rect x="340" y="470" width="380" height="11" rx="5.5"/>
+    <!-- Usage inline -->
+    <g font-size="15" fill="#c2c0b6">
+      <rect x="214" y="290" width="384" height="30" rx="8" fill="#ffffff" fill-opacity="0.06"/>
+      <text x="226" y="310" fill-opacity="0.7">5h</text>
+      <rect x="250" y="303" width="36" height="5" rx="2.5" fill="#c2c0b6" fill-opacity="0.2"/>
+      <rect x="250" y="303" width="15" height="5" rx="2.5" fill="#5fb878"/>
+      <text x="294" y="310" font-weight="700">42%</text>
+      <text x="333" y="310" fill-opacity="0.6">2小时13分后重置</text>
+      <text x="460" y="310" fill-opacity="0.3">·</text>
+      <text x="474" y="310" fill-opacity="0.7">7d</text>
+      <rect x="497" y="303" width="36" height="5" rx="2.5" fill="#c2c0b6" fill-opacity="0.2"/>
+      <rect x="497" y="303" width="24" height="5" rx="2.5" fill="#e0a43a"/>
+      <text x="541" y="310" font-weight="700">67%</text>
     </g>
-    <rect x="320" y="548" width="780" height="76" rx="18" fill="#ffffff" stroke="#e0ddd3"/>
-    <text x="346" y="592" font-size="15" fill="#a3a199">回复…</text>
 
-    <!-- The usage bar (expanded) -->
-    <g filter="url(#sh2)">
-      <rect x="470" y="96" width="320" height="214" rx="12" fill="#262624" fill-opacity="0.96" stroke="#ffffff" stroke-opacity="0.12"/>
+    <!-- Below-composer row -->
+    <text x="178" y="374" font-size="15" fill="#c2c0b6">Project</text>
+    <rect x="700" y="362" width="140" height="14" rx="7" fill="#3a3936"/>
+
+    <!-- Callout for inline -->
+    <g font-size="15" fill="#d97757" font-weight="600">
+      <path d="M406 324 C 406 400, 380 430, 360 456" fill="none" stroke="#d97757" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <text x="150" y="480">就在「+」右边 · 悬停看详情 · 点击刷新</text>
     </g>
+
+    <!-- Settings popup -->
+    <g filter="url(#sh2)"><rect x="880" y="76" width="260" height="276" rx="12" fill="#262624" stroke="#3a3936"/></g>
     <g font-size="13" fill="#f5f4ef">
-      <!-- pill row -->
-      <text x="484" y="122" font-weight="600" fill-opacity="0.85">5h</text>
-      <rect x="510" y="113" width="104" height="7" rx="3.5" fill="#fff" fill-opacity="0.15"/>
-      <rect x="510" y="113" width="44" height="7" rx="3.5" fill="#5fb878"/>
-      <text x="652" y="122" font-weight="700" text-anchor="end">42%</text>
-      <text x="662" y="122" fill-opacity="0.65" font-size="12">2小时13分后重置</text>
-      <line x1="470" y1="138" x2="790" y2="138" stroke="#fff" stroke-opacity="0.1"/>
-
-      <!-- rows -->
-      <text x="484" y="162">5 小时</text>
-      <text x="776" y="162" text-anchor="end"><tspan font-weight="700">42%</tspan><tspan fill-opacity="0.6" font-size="12"> 2小时13分后重置</tspan></text>
-      <rect x="484" y="170" width="292" height="7" rx="3.5" fill="#fff" fill-opacity="0.15"/>
-      <rect x="484" y="170" width="123" height="7" rx="3.5" fill="#5fb878"/>
-
-      <text x="484" y="202">7 天 · 全部模型</text>
-      <text x="776" y="202" text-anchor="end"><tspan font-weight="700">67%</tspan><tspan fill-opacity="0.6" font-size="12"> 3天4小时后重置</tspan></text>
-      <rect x="484" y="210" width="292" height="7" rx="3.5" fill="#fff" fill-opacity="0.15"/>
-      <rect x="484" y="210" width="196" height="7" rx="3.5" fill="#e0a43a"/>
-
-      <text x="484" y="242">7 天 · Opus</text>
-      <text x="776" y="242" text-anchor="end"><tspan font-weight="700">86%</tspan><tspan fill-opacity="0.6" font-size="12"> 3天4小时后重置</tspan></text>
-      <rect x="484" y="250" width="292" height="7" rx="3.5" fill="#fff" fill-opacity="0.15"/>
-      <rect x="484" y="250" width="251" height="7" rx="3.5" fill="#e0574a"/>
-
-      <text x="484" y="290" fill-opacity="0.65" font-size="12">刚刚更新</text>
-      <rect x="732" y="274" width="44" height="22" rx="6" fill="#fff" fill-opacity="0.12"/>
-      <text x="754" y="290" text-anchor="middle" font-size="12">刷新</text>
+      <text x="898" y="104" font-weight="700" font-size="14">Claude Usage Bar</text>
+      <text x="898" y="130" font-size="11" fill="#a3a199" font-weight="600">显示哪些用量</text>
+      <line x1="898" y1="140" x2="1122" y2="140" stroke="#3a3936"/>
+      <rect x="898" y="150" width="13" height="13" rx="3" fill="#6b6a65"/>
+      <text x="920" y="161" fill="#a3a199">5 小时（始终显示）</text>
+      <line x1="898" y1="172" x2="1122" y2="172" stroke="#3a3936"/>
+      <rect x="898" y="182" width="13" height="13" rx="3" fill="#d97757"/>
+      <path d="M901 189l3 3 5-6" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <text x="920" y="193">7 天 · 全部模型</text>
+      <line x1="898" y1="204" x2="1122" y2="204" stroke="#3a3936"/>
+      <rect x="898.5" y="214.5" width="12" height="12" rx="3" fill="none" stroke="#6b6a65"/>
+      <text x="920" y="225">7 天 · Opus</text>
+      <line x1="898" y1="236" x2="1122" y2="236" stroke="#3a3936"/>
+      <rect x="898.5" y="246.5" width="12" height="12" rx="3" fill="none" stroke="#6b6a65"/>
+      <text x="920" y="257">7 天 · Sonnet</text>
+      <text x="898" y="292" font-size="11" fill="#a3a199" font-weight="600">语言</text>
+      <line x1="898" y1="302" x2="1122" y2="302" stroke="#3a3936"/>
+      <text x="898" y="327">界面语言</text>
+      <rect x="1030" y="312" width="92" height="24" rx="6" fill="none" stroke="#3a3936"/>
+      <text x="1042" y="328">中文</text>
+      <path d="M1104 321l4 4 4-4" stroke="#f5f4ef" stroke-width="1.5" fill="none"/>
     </g>
-
-    <!-- Callouts -->
-    <g font-size="14" fill="#d97757" font-weight="600">
-      <path d="M800 118 C 860 118, 880 110, 920 104" fill="none" stroke="#d97757" stroke-width="1.5" stroke-dasharray="4 4"/>
-      <text x="928" y="100">单击展开 · 拖动换位置</text>
-      <path d="M800 230 C 860 230, 880 236, 920 240" fill="none" stroke="#d97757" stroke-width="1.5" stroke-dasharray="4 4"/>
-      <text x="928" y="236">绿 &lt; 50% · 黄 50–80% · 红 ≥ 80%</text>
+    <g font-size="15" fill="#d97757" font-weight="600">
+      <path d="M1010 356 C 1010 410, 1000 440, 980 456" fill="none" stroke="#d97757" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <text x="880" y="480">点扩展图标打开设置</text>
+      <text x="880" y="502" font-weight="400" fill-opacity="0.85">7 天额度开关 · 中 / En 切换</text>
     </g>
   </g>
 </svg>

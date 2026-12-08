@@ -1,0 +1,4 @@
+{
+  "extDescription": { "message": "Shows your 5-hour Claude usage right inside the claude.ai chat box. No more digging into Settings → Usage." },
+  "actionTitle": { "message": "Claude Usage Bar settings" }
+}

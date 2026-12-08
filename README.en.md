@@ -11,7 +11,7 @@
 
 <p><a href="README.md">中文</a> · <b>English</b></p>
 
-<p>A small bar pinned to the top of claude.ai that shows your <b>5-hour usage</b> and <b>when it resets</b>.<br>No more digging into Settings → Usage.</p>
+<p>Shows your <b>5-hour usage</b> and <b>when it resets</b> right inside the claude.ai chat box.<br>No more digging into Settings → Usage.</p>
 
 </div>
 
@@ -20,25 +20,28 @@
 ## Preview
 
 <p align="center">
-  <img src="assets/preview.svg" alt="Expanded usage panel (illustration)" width="88%">
+  <img src="assets/preview.svg" alt="Usage in the chat box, and the settings popup (illustration)" width="88%">
 </p>
-<p align="center"><sub>Illustration. The UI text is in Chinese and the numbers are made up.</sub></p>
+<p align="center"><sub>Illustration with made-up numbers. The UI can be switched to English in the settings.</sub></p>
 
 ## Features
 
-- **Always visible**: 5-hour usage %, a progress bar and a reset countdown at the top of the page
-- **Details on click**: 7-day limits (all models / Opus / Sonnet …), whatever the API returns
+- **Inside the chat box**: 5-hour usage %, a mini progress bar and a reset countdown, right next to the "+" button. It picks up Claude's own font and colors, in both light and dark mode
+- **Details on hover**: every limit and when each one resets
+- **Optional 7-day limits**: choose in the settings whether to also show 7-day usage (all models / Opus / Sonnet)
+- **English / Chinese**: switch in the settings; defaults to your browser language
 - **Color-coded**: green under 50%, yellow 50–80%, red 80% and above
 - **Auto-refresh**: on a timer, plus a few times after you send a message
-- **Draggable**: put it anywhere; the position is remembered
-- **Tiny**: one JS file, zero dependencies, and the only permission it asks for is `storage`
+- **Tiny**: plain JavaScript, zero dependencies, and the only permission it asks for is `storage`
 
 ## Install
 
 1. `git clone https://github.com/yihuang0830/claude-usage-bar.git`, or **Code → Download ZIP** and unzip it
 2. Open `chrome://extensions` and turn on **Developer mode**
 3. Click **Load unpacked** and pick the folder
-4. Open or reload <https://claude.ai>
+4. Open or reload <https://claude.ai>. Your usage appears to the right of the "+" in the chat box
+
+Click the extension icon in the toolbar to open the settings.
 
 It installs the same way in Edge, Brave and Arc.
 

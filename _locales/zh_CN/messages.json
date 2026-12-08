@@ -1,0 +1,4 @@
+{
+  "extDescription": { "message": "在 claude.ai 聊天输入框里显示 5 小时用量，不用再点进 Settings → Usage。" },
+  "actionTitle": { "message": "Claude Usage Bar 设置" }
+}
